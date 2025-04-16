@@ -22,7 +22,7 @@ gem 'bootstrap', '~> 5.3.3'
 gem 'sassc-rails' 
 gem 'jquery-rails'
 
-gem "font-awesome-sass", "~> 5.15"
+gem "font-awesome-sass", "~> 6.7"
 
 # Use Kredis to get higher-level data types in Redis [https://github.com/rails/kredis]
 # gem "kredis"
