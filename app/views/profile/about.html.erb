@@ -1,16 +1,30 @@
+<!-- this is my about page which simply contains a picture of myself and a bootstrap accordion with other images. -->
+<!-- I can hardly see these comments on my screen so hopefully theyre more visible for you -->
+<! the hashtags would not work, all my comments are in these types of brackets -->
+
+
+
+
+
+
+
 <div class="accordion" id="accordionExample">
         <h1 class = "text-center">about gi</h1>
         <%= image_tag "me.jpeg", alt: "hi", class: "myimage d-block mx-auto mb-3 rounded", width: 300, height: 300 %>
 
 
         <div class="accordion-item">
+
           <!-- first item -->
+
           <h2 class="accordion-header" id="headingTwo">
             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
               early life
             </button>
           </h2>
+
           <!-- the image -->
+
             <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <%= image_tag "potty.jpeg", alt: "hi", width: 300, height: 300%>
@@ -19,13 +33,16 @@
           </div>
 
         <!-- second item -->
+
         <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
                 career
               </button>
             </h2>
+
             <!-- the image -->
+
             <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <%= image_tag "pizza.jpeg", alt: "hi", width: 300, height: 300%>
@@ -34,13 +51,16 @@
           </div>
 
           <!-- third item -->
+
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
                 personal life
               </button>
             </h2>
+
             <!-- the image -->
+
             <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <%= image_tag "dogdj.jpeg", alt: "hi", width: 300, height: 300%>
@@ -49,13 +69,16 @@
           </div>
 
           <!-- fourth item -->
+
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
                 public image
               </button>
             </h2>
+
             <!-- the image -->
+
             <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <%= image_tag "pasta.jpeg", alt: "hi", width: 300, height: 300%>
@@ -64,13 +87,16 @@
           </div>
 
           <!-- fifth item -->
+
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
                 health
               </button>
             </h2>
+
             <!-- the image -->
+
             <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <%= image_tag "robert.jpeg", alt: "hi", width: 300, height: 300%>
@@ -79,13 +105,16 @@
           </div>
 
           <!-- sixth item -->
+
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6">
                 death
               </button>
             </h2>
+
             <!-- the image -->
+
             <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <%= image_tag "webtech.jpeg", alt: "hi", width: 300, height: 300%>
@@ -94,13 +123,16 @@
           </div>
 
           <!-- seventh item -->
+
           <div class="accordion-item">
             <h2 class="accordion-header" id="headingTwo">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7">
                 see also
               </button>
             </h2>
+
             <!-- the image -->
+
             <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
               <div class="accordion-body">
                 <a href="https://en.wikipedia.org/wiki/Justin_Bieber">justin bieber</a>

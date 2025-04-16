@@ -1,3 +1,7 @@
+<!-- this file defines whats displayed on all of my pages -->
+<!-- this is the navbar -->
+<!-- for some reason normal comments work on this page -->
+
 <!DOCTYPE html>
 <html>
   <head>
@@ -12,11 +16,17 @@
   <nav class="navbar navbar-expand-lg navbar-light ps-2">
     <div class="container">
       <a class="navbar-brand" href="/">Gi
-        <i class="fa-solid fa-hippo"></i>
+
+        <!-- this is a font awesome icon which will not appear for some reason -->
+        <!-- i spoke to tarimo about it, but he never got back to me about why it could not be working -->
+
+        <i class="fa-solid fa-hippo"></i> 
+        
+      
       </a>
       <div class="collapse navbar-collapse">
         <div class="navbar-nav">
-          <a class="nav-item"><%= link_to 'home', root_path, class: 'nav-link' %><a>
+          <a class="nav-item"><%= link_to 'home', root_path, class: 'nav-link' %><a>  <!-- special rails link_to tag to direct to other routes -->
           <a class="nav-item"><%= link_to 'about', about_path, class: 'nav-link' %></a>
           <a class="nav-item"><%= link_to 'portfolio', portfolio_path, class: 'nav-link' %></a>
         </div>
