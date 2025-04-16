@@ -1,0 +1,59 @@
+@import "bootstrap";
+@import "font-awesome";
+@import 'font-awesome-sprockets';
+
+
+/* this is my stylesheet */
+
+/* sets the background color of the nav. common across all pages */
+nav {
+    background-color: pink;
+}
+
+/* sets the background color of my jumbotron (index.html) */
+.jumbotron{
+    background-color: #f8d7da;
+}
+
+/* makes it so the line in my jumbotron doesn't span it fully (index.html) */
+.indexhr {
+    width: 95%;
+}
+
+/* centers my carousel */
+#carouselExampleControls{
+    max-width: 800px; 
+    margin: auto;
+}
+
+// class thats assigned to the body of my index page when the timer runs out. initializes the animation
+.party {
+    animation-name: colors;
+    animation-duration: 5s;
+    animation-iteration-count: 10;
+}
+
+// the picture that's displayed when the timer runs out
+#partypic {
+    border: 5px solid pink;
+    display: none;
+    width: 800px;
+    height: 300px;
+    margin: 0 auto;
+}
+
+
+// the animation cycles through 10 diffrent colors
+@keyframes colors {
+    0%{background-color: green;}
+    10%{background-color: red;}
+    20%{background-color: purple;}
+    30%{background-color: orange;}
+    40%{background-color: blue;}
+    50%{background-color: yellow;}
+    60%{background-color: pink;}
+    70%{background-color: teal;}
+    80%{background-color: magenta;}
+    90%{background-color: white;}
+    100%{background-color: gold;}
+}

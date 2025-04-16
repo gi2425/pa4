@@ -1,0 +1,34 @@
+<div class = "text-center container">
+        <h3>some code i&apos;ve written</h3>
+    </div>
+
+    <!-- my carousel which include some code ive written -->
+    <div id="carouselExampleControls" class="carousel slide mb-3">
+        <div class="carousel-inner rounded">
+            <div class="carousel-item active">
+                <%= image_tag "hello.jpeg", class: "d-block w-100", alt: "hi", width: 600, height: 500%>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "onetoten.jpeg", class: "d-block w-100", alt: "hi", width: 600, height: 500%>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "evenodd.jpeg", class: "d-block w-100", alt: "hi", width: 600, height: 500%>
+            </div>
+            <div class="carousel-item">
+                <%= image_tag "addup.jpeg", class: "d-block w-100", alt: "hi", width: 600, height: 500%>
+            </div>
+            <div class="carousel-item">
+               <%= image_tag "calculator.jpeg", class: "d-block w-100", alt: "hi", width: 600, height: 500%>
+            </div>
+        </div>
+
+        <!-- the left and right buttons for the carousel -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
